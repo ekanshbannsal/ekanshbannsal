@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://www.linkedin.com/in/ekansh-bansal-a45032381">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A8E6CF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Software+Developer;B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Contributing+to+Kyverno%2C+Karmada+%26+Linkerd" alt="Full-Stack Developer · Software Developer · B.Tech CSE (AI/ML) at Mirai School of Technology" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A8E6CF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Software+Developer;B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Contributing+to+Meshery%2C+OPA+%26+cert-manager" alt="Full-Stack Developer · Software Developer · B.Tech CSE (AI/ML) at Mirai School of Technology" />
 </a>
 
 <a href="https://www.linkedin.com/in/ekansh-bansal-a45032381"><img src="https://img.shields.io/badge/LinkedIn-Ekansh%20Bansal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -20,9 +20,9 @@
 
 - 🎓 **B.Tech CSE (AI/ML)** at **Mirai School of Technology**
 - 💼 **Full-Stack Developer** · **Software Developer**
-- 🧩 Open-source contributor to CNCF projects — **Open Policy Agent**, **cert-manager**, **SPIFFE/SPIRE**, **NATS**, **Kyverno**, **Karmada**, **Linkerd**
-- 🛠️ **10 merged pull requests** so far, mostly correctness and security fixes in cloud-native and Python tooling
-- 🔍 Recent upstream work: policy evaluation, certificate validation, message redelivery and image encoding fixes
+- 🧩 Open-source contributor to CNCF projects — **Meshery**, **Kubescape**, **Open Policy Agent**, **cert-manager**, **SPIFFE/SPIRE**, **NATS**, **Kyverno**, **Karmada**, **Linkerd**
+- 🛠️ **26 merged pull requests** so far, mostly CI hardening, docs, correctness and security fixes in cloud-native and Python tooling
+- 🔍 Recent upstream work: GitHub Actions and docs hardening across Meshery, policy evaluation, certificate validation, message redelivery and image encoding fixes
 - 💻 Writing **Go** and **Python** upstream, **JavaScript** in my own projects
 
 ### 🛠️ Tech stack
@@ -33,21 +33,24 @@
 
 ### 🧩 Open-source contributions
 
-**10 merged pull requests** across 9 upstream projects. [See all merged PRs →](https://github.com/search?q=author%3Aekanshbannsal+is%3Apr+is%3Amerged&type=pullrequests)
+**26 merged pull requests** across 10 upstream projects. [See all merged PRs →](https://github.com/search?q=author%3Aekanshbannsal+is%3Apr+is%3Amerged&type=pullrequests)
 
 | Project | Merged work |
 | :--- | :--- |
+| **[meshery/meshery](https://github.com/meshery/meshery)** · Cloud native manager (CNCF) | [Pass github_token to label-commenter and use sparse checkout](https://github.com/meshery/meshery/pull/25488) · [Sync GraphQL reference with schema and add drift check](https://github.com/meshery/meshery/pull/25249) · [Align UI schema contributor guide with @meshery/schemas](https://github.com/meshery/meshery/pull/25247) · **17 merged** |
+| **[kubescape/kubescape](https://github.com/kubescape/kubescape)** · Kubernetes security (CNCF) | [Check nil writer and prepare output for github-actions image scans](https://github.com/kubescape/kubescape/pull/6559) · **1 merged** |
 | **[open-policy-agent/opa](https://github.com/open-policy-agent/opa)** · Policy engine (CNCF) | [Copy containers along path in mergeTermWithValues](https://github.com/open-policy-agent/opa/pull/9697) · **1 merged** |
 | **[cert-manager/cert-manager](https://github.com/cert-manager/cert-manager)** · X.509 certificate management (CNCF) | [Reject unknown extended key usage OIDs in CSRs](https://github.com/cert-manager/cert-manager/pull/9676) · **1 merged** |
 | **[spiffe/spire](https://github.com/spiffe/spire)** · Workload identity (CNCF) | [Validate signed X509-SVID against expected entry before caching](https://github.com/spiffe/spire/pull/7493) · **1 merged** |
 | **[nats-io/nats-server](https://github.com/nats-io/nats-server)** · Messaging (CNCF) | [Preserve non-purged redelivery entries during stream purge](https://github.com/nats-io/nats-server/pull/8990) · **1 merged** |
-| **[meshery/meshery](https://github.com/meshery/meshery)** · Cloud native manager (CNCF) | [Align UI schema contributor guide with @meshery/schemas](https://github.com/meshery/meshery/pull/25247) · [Clarify snippet shortcodes and add creation example](https://github.com/meshery/meshery/pull/25159) · **2 merged** |
 | **[python-pillow/Pillow](https://github.com/python-pillow/Pillow)** · Imaging library | [Avoid writing duplicate GIF global header](https://github.com/python-pillow/Pillow/pull/10692) · **1 merged** |
 | **[bokeh/bokeh](https://github.com/bokeh/bokeh)** · Interactive visualization | [Fix BooleanFormatter icon rendering in DataTable](https://github.com/bokeh/bokeh/pull/15918) · **1 merged** |
 | **[feast-dev/feast](https://github.com/feast-dev/feast)** · Feature store | [Write through mutations on file/blob Registry in RegistryServer](https://github.com/feast-dev/feast/pull/7254) · **1 merged** |
 | **[kedro-org/kedro](https://github.com/kedro-org/kedro)** · Data pipelines | [Preserve dataset factory patterns in DataCatalog.to_config()](https://github.com/kedro-org/kedro/pull/5884) · **1 merged** |
 
-<sub>**In review right now:** [kyverno #18988](https://github.com/kyverno/kyverno/pull/18988) · [karmada #8142](https://github.com/karmada-io/karmada/pull/8142) · [linkerd2 #15829](https://github.com/linkerd/linkerd2/pull/15829) · [jaeger #10321](https://github.com/jaegertracing/jaeger/pull/10321) · [vitess #22293](https://github.com/vitessio/vitess/pull/22293) · [tektoncd/pipeline #11109](https://github.com/tektoncd/pipeline/pull/11109) · [kubevirt #20139](https://github.com/kubevirt/kubevirt/pull/20139) · [keylime #1988](https://github.com/keylime/keylime/pull/1988) · [kubescape #6559](https://github.com/kubescape/kubescape/pull/6559) · [python-tuf #3067](https://github.com/theupdateframework/python-tuf/pull/3067)</sub>
+<sub>**In review right now:** [kyverno #18988](https://github.com/kyverno/kyverno/pull/18988) · [karmada #8142](https://github.com/karmada-io/karmada/pull/8142) · [linkerd2 #15829](https://github.com/linkerd/linkerd2/pull/15829) · [jaeger #10321](https://github.com/jaegertracing/jaeger/pull/10321) · [vitess #22293](https://github.com/vitessio/vitess/pull/22293) · [tektoncd/pipeline #11109](https://github.com/tektoncd/pipeline/pull/11109) · [kubevirt #20139](https://github.com/kubevirt/kubevirt/pull/20139) · [keylime #1988](https://github.com/keylime/keylime/pull/1988) · [python-tuf #3067](https://github.com/theupdateframework/python-tuf/pull/3067) · [distribution #5116](https://github.com/distribution/distribution/pull/5116) · [open-feature/js-sdk #1520](https://github.com/open-feature/js-sdk/pull/1520)</sub>
+
+<sub>**CI/docs review queue:** [meshery #25490](https://github.com/meshery/meshery/pull/25490) · [meshery #25489](https://github.com/meshery/meshery/pull/25489) · [meshery #25487](https://github.com/meshery/meshery/pull/25487) · [meshery #25486](https://github.com/meshery/meshery/pull/25486) · [meshery #25418](https://github.com/meshery/meshery/pull/25418) · [kubescape #6611](https://github.com/kubescape/kubescape/pull/6611) · [kubescape #6610](https://github.com/kubescape/kubescape/pull/6610) · [kubescape #6609](https://github.com/kubescape/kubescape/pull/6609) · [kubescape #6608](https://github.com/kubescape/kubescape/pull/6608) · [kubescape #6607](https://github.com/kubescape/kubescape/pull/6607)</sub>
 
 ### 🚀 Featured projects
 
