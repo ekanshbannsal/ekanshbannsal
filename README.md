@@ -49,6 +49,13 @@
 
 <sub>**In review right now:** [kyverno #18988](https://github.com/kyverno/kyverno/pull/18988) · [karmada #8142](https://github.com/karmada-io/karmada/pull/8142) · [linkerd2 #15829](https://github.com/linkerd/linkerd2/pull/15829) · [jaeger #10321](https://github.com/jaegertracing/jaeger/pull/10321) · [vitess #22293](https://github.com/vitessio/vitess/pull/22293) · [tektoncd/pipeline #11109](https://github.com/tektoncd/pipeline/pull/11109) · [kubevirt #20139](https://github.com/kubevirt/kubevirt/pull/20139) · [keylime #1988](https://github.com/keylime/keylime/pull/1988) · [kubescape #6559](https://github.com/kubescape/kubescape/pull/6559) · [python-tuf #3067](https://github.com/theupdateframework/python-tuf/pull/3067)</sub>
 
+### 🚀 Featured projects
+
+| Project | What it is | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[ForecastGuard AI](https://github.com/ekanshbannsal/sih78)** | Forecast-bust detection dashboard for Indian medium-range weather forecasts — ensemble spread, 10-year verification error climatology and synoptic-system identification. Smart India Hackathon Problem #79 | React 19 · Vite · Tailwind · Leaflet · Express | [Repo](https://github.com/ekanshbannsal/sih78) |
+| **[Employee Management System](https://github.com/ekanshbannsal/Employee_Management_system)** | Employee CRUD dashboard with request logging and authentication middleware | Node.js · Express 5 · EJS · MongoDB | [Repo](https://github.com/ekanshbannsal/Employee_Management_system) |
+
 ### 📊 GitHub stats
 
 <p align="center">
