@@ -21,8 +21,8 @@
 - 🎓 **B.Tech CSE (AI/ML)** at **Mirai School of Technology**
 - 💼 **Full-Stack Developer** · **Software Developer**
 - 🧩 Open-source contributor to CNCF projects — **Meshery**, **Kubescape**, **Open Policy Agent**, **cert-manager**, **SPIFFE/SPIRE**, **NATS**, **Kyverno**, **Karmada**, **Linkerd**
-- 🛠️ **53 merged pull requests** across 10 upstream projects, focused on Go/Python correctness fixes, nil & boundary guards, security hardening, and CI workflows
-- 🔍 Recent upstream work: Kubescape printers/HTTP/MCP/getter fixes, Meshery GitHub Actions & docs hardening, plus fixes in OPA, cert-manager, SPIRE, and NATS
+- 🛠️ **65 merged pull requests** across 11 upstream projects, focused on Go/Python correctness fixes, nil & boundary guards, security hardening, and CI workflows
+- 🔍 Recent upstream work: Kubescape printers/HTTP/image-scan/MCP/getter fixes, Meshery GitHub Actions & docs hardening, plus fixes in OPA, cert-manager, SPIRE, and NATS
 - 💻 Writing **Go** and **Python** upstream, **JavaScript** in my own projects
 
 ### 🛠️ Tech stack
@@ -33,11 +33,11 @@
 
 ### 🧩 Open-source contributions
 
-**53 merged pull requests** across 10 upstream projects. [See all merged PRs →](https://github.com/search?q=author%3Aekanshbannsal+is%3Apr+is%3Amerged&type=pullrequests)
+**65 merged pull requests** across 11 upstream projects. [See all merged PRs →](https://github.com/search?q=author%3Aekanshbannsal+is%3Apr+is%3Amerged&type=pullrequests)
 
 | Project | Merged work |
 | :--- | :--- |
-| **[kubescape/kubescape](https://github.com/kubescape/kubescape)** · Kubernetes security (CNCF) | [Centralize nil Kubernetes client and DynamicClient guards in mcpserver](https://github.com/kubescape/kubescape/pull/6767) · [Validate every Origin header in SSE cross-origin guard](https://github.com/kubescape/kubescape/pull/6766) · [Set Content-Type headers and guard nil scan result in Metrics handler](https://github.com/kubescape/kubescape/pull/6909) · **25 merged** |
+| **[kubescape/kubescape](https://github.com/kubescape/kubescape)** · Kubernetes security (CNCF) | [Return early on cleanup and preserve cause in copaPatch timeout](https://github.com/kubescape/kubescape/pull/7035) · [Parse RFC 8288 Link headers and rel tokens in GHCR pagination](https://github.com/kubescape/kubescape/pull/7025) · [Centralize nil Kubernetes client and DynamicClient guards in mcpserver](https://github.com/kubescape/kubescape/pull/6767) · **36 merged** |
 | **[meshery/meshery](https://github.com/meshery/meshery)** · Cloud native manager (CNCF) | [Add concurrency, timeout, and rebase retry on push in discussions-data-files-update](https://github.com/meshery/meshery/pull/25490) · [Add required release-tag input and TLS verification in release-notes-notification-email](https://github.com/meshery/meshery/pull/25486) · [Pass github_token to label-commenter and use sparse checkout](https://github.com/meshery/meshery/pull/25488) · **20 merged** |
 | **[open-policy-agent/opa](https://github.com/open-policy-agent/opa)** · Policy engine (CNCF) | [Copy containers along path in mergeTermWithValues](https://github.com/open-policy-agent/opa/pull/9697) · **1 merged** |
 | **[cert-manager/cert-manager](https://github.com/cert-manager/cert-manager)** · X.509 certificate management (CNCF) | [Reject unknown extended key usage OIDs in CSRs](https://github.com/cert-manager/cert-manager/pull/9676) · **1 merged** |
@@ -47,10 +47,11 @@
 | **[bokeh/bokeh](https://github.com/bokeh/bokeh)** · Interactive visualization | [Fix BooleanFormatter icon rendering in DataTable](https://github.com/bokeh/bokeh/pull/15918) · **1 merged** |
 | **[feast-dev/feast](https://github.com/feast-dev/feast)** · Feature store | [Write through mutations on file/blob Registry in RegistryServer](https://github.com/feast-dev/feast/pull/7254) · **1 merged** |
 | **[kedro-org/kedro](https://github.com/kedro-org/kedro)** · Data pipelines | [Preserve dataset factory patterns in DataCatalog.to_config()](https://github.com/kedro-org/kedro/pull/5884) · **1 merged** |
+| **[sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks)** · Music & visual programming (Sugar Labs) | [Handle non-OK HTTP responses in shared AI lifecycle](https://github.com/sugarlabs/musicblocks/pull/11184) · **1 merged** |
 
-<sub>**In review right now:** [headlamp #9641](https://github.com/kubernetes-sigs/headlamp/pull/9641) · [musicblocks #11184](https://github.com/sugarlabs/musicblocks/pull/11184) · [Submitty #13782](https://github.com/Submitty/Submitty/pull/13782) · [kyverno #18988](https://github.com/kyverno/kyverno/pull/18988) · [karmada #8142](https://github.com/karmada-io/karmada/pull/8142) · [linkerd2 #15829](https://github.com/linkerd/linkerd2/pull/15829) · [jaeger #10321](https://github.com/jaegertracing/jaeger/pull/10321) · [tektoncd/pipeline #11109](https://github.com/tektoncd/pipeline/pull/11109) · [kubevirt #20139](https://github.com/kubevirt/kubevirt/pull/20139) · [keylime #1988](https://github.com/keylime/keylime/pull/1988) · [python-tuf #3067](https://github.com/theupdateframework/python-tuf/pull/3067) · [distribution #5116](https://github.com/distribution/distribution/pull/5116) · [open-feature/js-sdk #1520](https://github.com/open-feature/js-sdk/pull/1520)</sub>
+<sub>**In review right now:** [headlamp #9641](https://github.com/kubernetes-sigs/headlamp/pull/9641) · [kyverno #18988](https://github.com/kyverno/kyverno/pull/18988) · [karmada #8142](https://github.com/karmada-io/karmada/pull/8142) · [linkerd2 #15829](https://github.com/linkerd/linkerd2/pull/15829) · [jaeger #10321](https://github.com/jaegertracing/jaeger/pull/10321) · [tektoncd/pipeline #11109](https://github.com/tektoncd/pipeline/pull/11109) · [kubevirt #20139](https://github.com/kubevirt/kubevirt/pull/20139) · [keylime #1988](https://github.com/keylime/keylime/pull/1988) · [python-tuf #3067](https://github.com/theupdateframework/python-tuf/pull/3067) · [distribution #5116](https://github.com/distribution/distribution/pull/5116) · [open-feature/js-sdk #1520](https://github.com/open-feature/js-sdk/pull/1520)</sub>
 
-<sub>**Meshery & Kubescape in review:** [meshery #25487](https://github.com/meshery/meshery/pull/25487) · [meshery #25418](https://github.com/meshery/meshery/pull/25418) · [kubescape #6915](https://github.com/kubescape/kubescape/pull/6915)</sub>
+<sub>**Meshery in review:** [meshery #25487](https://github.com/meshery/meshery/pull/25487) · [meshery #25418](https://github.com/meshery/meshery/pull/25418)</sub>
 
 ### 🚀 Featured projects
 
